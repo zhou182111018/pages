@@ -1,20 +1,3 @@
-- name: InfoRSS
-  url: /pages/inforss/
-  category: 其他
-  description: 信息订阅与 RSS 相关页面。
-  tag: RSS
-  order: 90
-  pinned: true
-  icon: amy-zyhhh.github.io
-  target: _self
-- name: Paper
-  url: https://amy-zyhhh.github.io/paper/
-  category: 其他
-  description: 论文、阅读与资料整理页面。
-  tag: 论文
-  order: 100
-  pinned: true
-  icon: amy-zyhhh.github.io
 - name: connect
   url: https://connect.garmin.cn/app/home
   category: 其他
