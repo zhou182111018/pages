@@ -145,10 +145,17 @@
   tag: 数据库
   order: 70
   icon: webofscience.com
-- name: 新锐分区
+- name: 中科院分区
+  url: https://libcasjqt.scau.edu.cn/
+  category: 学术资源
+  description: 中科院期刊分区指南入口。
+  tag: 分区
+  order: 80
+  icon: xr-scholar.com
+  - name: 新锐分区
   url: https://www.xr-scholar.com/Guide
   category: 学术资源
   description: 新锐期刊分区指南入口。
   tag: 分区
-  order: 80
+  order: 90
   icon: xr-scholar.com
