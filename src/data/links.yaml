@@ -148,11 +148,11 @@
 - name: 中科院分区
   url: https://libcasjqt.scau.edu.cn/
   category: 学术资源
-  description: 中科院期刊分区指南入口。
+  description: 华南农业大学图书馆中科院期刊历年升级版大类分区查询。
   tag: 分区
   order: 80
-  icon: xr-scholar.com
-  - name: 新锐分区
+  icon: libcasjqt.scau.edu.cn
+- name: 新锐分区
   url: https://www.xr-scholar.com/Guide
   category: 学术资源
   description: 新锐期刊分区指南入口。
